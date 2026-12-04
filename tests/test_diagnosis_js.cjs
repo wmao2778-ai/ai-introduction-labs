@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.join(__dirname,'../task2-diagnosis'),ctx={window:{}};vm.createContext(ctx);
+for(const name of ['data/ddxplus.js','model-bundle.js'])vm.runInContext(fs.readFileSync(path.join(root,name),'utf8'),ctx);
+const M=require('../task2-diagnosis/model.js'),data=ctx.window.DDXPLUS,b=ctx.window.DIAGNOSIS_MODEL;
+for(const [name,tree] of [['pruned',b.tree],['baseline',b.baseline]]){const r=M.evaluate(tree,data.test,data),expected=b.summary[name];assert.equal(r.accuracy,expected.accuracy);assert.ok(Math.abs(r.macroF1-expected.macroF1)<1e-12);assert.equal(JSON.stringify(r.matrix),JSON.stringify(expected.matrix));for(let i=0;i<1000;i++)assert.equal(r.cases[i].prediction,expected.cases[i].prediction);}
+const unknown=M.predict(b.tree,{});assert.equal(unknown.fallback,true);assert.equal(unknown.node.id,'n');const e=M.decode(data.test[156],data,156);const original=M.predict(b.tree,e.x);delete e.x[b.tree.feature];const missing=M.predict(b.tree,e.x);assert.equal(missing.fallback,true);assert.equal(missing.node.id,'n');console.log('Diagnosis JS: 2,000 predictions match Python; metrics and missing-value fallback passed.');
