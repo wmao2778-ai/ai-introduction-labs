@@ -1,0 +1,4 @@
+# 任务 3、4 的计算与绘图依赖；网页无需 Python。
+numpy>=1.24
+matplotlib>=3.7
+# 仅重新导出公开 digits 数据时另装 scikit-learn。

@@ -1,0 +1,8 @@
+{
+  "frozenAtUTC": "2026-12-15T13:06:49.554210+00:00",
+  "forecastSha256": "302f2d31529f8564650025dfa62bd6c922bbe020bb12c61ae35427c3a456df61",
+  "modelSha256": "603da8fdd0dae333661d7574b80963aa94493a9144f41dd6dfa9597d209e3959",
+  "python": "3.9.13",
+  "numpy": "1.21.5",
+  "targetActualReadBeforeFreeze": false
+}

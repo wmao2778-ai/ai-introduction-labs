@@ -1,1 +1,1 @@
-{"name":"ai-course-labs","version":"1.0.0","private":true,"description":"A* 路径规划与 ID3 疾病诊断教学实验","scripts":{"test":"node tests/test_astar.cjs && node tests/test_diagnosis_js.cjs","serve":"node scripts/serve.cjs"},"engines":{"node":">=18"}}
+{"name":"ai-course-labs","version":"1.1.0","private":true,"description":"搜索、知识推理、KNN 与天气神经网络教学实验","scripts":{"test":"node tests/test_astar.cjs && node tests/test_diagnosis_js.cjs && node tests/test_knn_js.cjs","serve":"node scripts/serve.cjs"},"engines":{"node":">=18"}}

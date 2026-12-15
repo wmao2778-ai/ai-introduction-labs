@@ -1,0 +1,43 @@
+{
+  "provider": "Reliable Prognosis / rp5.ru",
+  "station": "杭州市(机场) METAR",
+  "icao": "ZSHC",
+  "rp5StationId": 5248,
+  "coordinates": {
+    "latitude": 30.233333333333,
+    "longitude": 120.43333333333,
+    "source": "RP5 页面见地图 onclick 的坐标"
+  },
+  "archiveUrl": "https://rp5.ru/METAR杭州市(机场)历史天气_",
+  "downloadUrl": "https://a2.rp5.ru/download/files.metar/ZS/ZSHC.01.01.2019.14.01.2026.1.0.0.cn.utf8.00000000.csv.gz",
+  "requestedStart": "2019-01-01",
+  "requestedEnd": "2026-01-14",
+  "timezone": "UTC+08:00",
+  "nominalIntervalMinutes": 30,
+  "timezoneEvidence": "RP5 下载表单 f_time_zone_add=8；导出表头为当地时间",
+  "rawHeader": [
+    "# 气象站 杭州市(机场), 中国, METAR=ZSHC，选择从 01.01.2019 至 14.01.2026, 所有日期",
+    "# 编码: UTF-8",
+    "# 数据由web站点“Reliable Prognosis”提供，rp5.ru",
+    "# 使用数据时，请自觉指出网站名称",
+    "# 气象参数代码见地址 http://rp5.ru/metar.php?metar=ZSHC&lang=cn",
+    "#"
+  ],
+  "quality": {
+    "rows": 123264,
+    "skipped": 38,
+    "derivedHumidity": 0,
+    "timestampColumn": "当地时间 杭州市(机场)",
+    "tempColumn": "T",
+    "humidityColumn": "U",
+    "dewpointColumn": "Td",
+    "timezone": "UTC+08:00",
+    "duplicatePolicy": "同一时间戳保留最后一条有效观测"
+  },
+  "exact15Labels": 2563,
+  "firstObservation": "2019-01-01T00:00:00+08:00",
+  "lastObservation": "2026-01-14T23:30:00+08:00",
+  "rawSha256": "1653a1ed958a8ac2423c61afd539fc6ca6e893430e62440600167579f3961acb",
+  "normalizedSha256": "5c1ce61a6a505002c73fbb10f8aefd066604cdad569389c3edb0191085d0f79a",
+  "note": "使用老师指定 RP5 页面所链接的机场 METAR 档案；不是把普通站 58457 的三小时观测改称 15:00。"
+}

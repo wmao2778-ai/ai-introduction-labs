@@ -22,7 +22,7 @@ class Assets(HTMLParser):
 
 
 def main():
-    for rel in ["index.html", "task1-astar/index.html", "task2-diagnosis/index.html"]:
+    for rel in ["index.html", "task1-astar/index.html", "task2-diagnosis/index.html", "task3-knn/index.html", "task4-weather/index.html"]:
         path = ROOT / rel
         Assets(path.parent).feed(path.read_text(encoding="utf-8"))
     ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}

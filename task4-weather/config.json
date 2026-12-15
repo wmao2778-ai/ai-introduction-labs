@@ -1,0 +1,11 @@
+{
+  "target": "2026-01-15T15:00:00+08:00",
+  "observation_cutoff": "2026-01-14T23:59:59+08:00",
+  "validation_start": "2025-11-01",
+  "calibration_start": "2025-12-16",
+  "source_start": "2019-01-01",
+  "station_note": "以 RP5 实际下载元数据核对站点；目标要求为 15:00 瞬时观测，不以日均或 14:00 代替。",
+  "history_file": "data/history.csv",
+  "actual_file": "data/target_actual.csv",
+  "target_year_confirmed_by_user": true
+}
